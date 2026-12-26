@@ -1,0 +1,10 @@
+{
+  "bug_id": "B06",
+  "version": "v1.3.0",
+  "level": "3·商店",
+  "repro_rate": 1.0,
+  "observed": {
+    "anchor_price": null,
+    "strike_through": false
+  }
+}

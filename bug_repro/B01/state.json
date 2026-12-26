@@ -1,0 +1,10 @@
+{
+  "bug_id": "B01",
+  "version": "v1.1.0",
+  "level": "0·首启",
+  "repro_rate": 0.95,
+  "observed": {
+    "onboarding_step": 0,
+    "toast_shown": false
+  }
+}

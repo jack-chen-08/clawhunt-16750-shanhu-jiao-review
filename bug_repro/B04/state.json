@@ -1,0 +1,9 @@
+{
+  "bug_id": "B04",
+  "version": "v1.3.0",
+  "level": "1·第一关",
+  "repro_rate": 1.0,
+  "observed": {
+    "complete_ts": null
+  }
+}

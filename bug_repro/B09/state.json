@@ -1,0 +1,9 @@
+{
+  "bug_id": "B09",
+  "version": "v1.3.0",
+  "level": "全局",
+  "repro_rate": 0.5,
+  "observed": {
+    "confirm_shown": false
+  }
+}

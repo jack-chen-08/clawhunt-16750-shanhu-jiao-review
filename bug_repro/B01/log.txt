@@ -1,0 +1,2 @@
+B01: steps reproduced, state captured in state.json
+RESULT: B01 CONFIRMED

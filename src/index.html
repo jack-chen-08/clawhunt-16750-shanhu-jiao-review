@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>珊瑚礁 · 商业化试玩评审样件 v1.3.0</title>
+<style>
+  html,body{margin:0;padding:0;background:#062a3f;color:#cfe9f5;font-family:system-ui,sans-serif}
+  #wrap{display:flex;gap:12px;padding:12px}
+  canvas{background:#0a3a58;border:2px solid #1d6e8f;border-radius:6px}
+  #panel{width:280px;font-size:13px;line-height:1.5}
+  #log{background:#031a27;border:1px solid #1d6e8f;border-radius:6px;padding:8px;
+       height:320px;overflow-y:auto;font-family:ui-monospace,monospace;font-size:11px;white-space:pre-wrap}
+  button{background:#1d6e8f;color:#fff;border:0;border-radius:4px;padding:5px 8px;cursor:pointer;margin:2px}
+  button:hover{background:#2a87ae}
+  .badge{display:inline-block;background:#1d6e8f;padding:1px 6px;border-radius:8px;margin-left:6px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div>
+    <canvas id="game" width="800" height="480"></canvas>
+    <div style="margin-top:6px">
+      <button id="btn_start">开始游戏</button>
+      <button id="btn_hint">新手引导</button>
+      <button id="btn_shop">商店</button>
+      <button id="btn_buy_pkg">购买 6 元礼包</button>
+      <button id="btn_watch_ad">看激励视频 +100 金币</button>
+      <button id="btn_reset">重置存档</button>
+    </div>
+  </div>
+  <div id="panel">
+    <div>版本：<span class="badge" id="ver">v1.3.0</span></div>
+    <div>关卡：<span id="lvl">0 · 首启</span></div>
+    <div>金币：<span id="coin">0</span></div>
+    <div>已购项：<span id="owned">无</span></div>
+    <div>引导步骤：<span id="onb">未开始</span></div>
+    <div style="margin-top:6px">运行日志：</div>
+    <div id="log"></div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

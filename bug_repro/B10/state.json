@@ -1,0 +1,10 @@
+{
+  "bug_id": "B10",
+  "version": "v1.0.0",
+  "level": "1·第一关",
+  "repro_rate": 0.4,
+  "observed": {
+    "fish_x_max": 777,
+    "canvas_w": 800
+  }
+}

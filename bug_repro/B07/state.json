@@ -1,0 +1,12 @@
+{
+  "bug_id": "B07",
+  "version": "v1.3.0",
+  "level": "3·商店",
+  "repro_rate": 0.85,
+  "observed": {
+    "ledger_codes": [
+      "INSUFFICIENT",
+      "INSUFFICIENT"
+    ]
+  }
+}

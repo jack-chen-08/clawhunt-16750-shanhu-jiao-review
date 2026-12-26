@@ -1,0 +1,9 @@
+{
+  "bug_id": "B08",
+  "version": "v1.2.0",
+  "level": "3·商店",
+  "repro_rate": 0.6,
+  "observed": {
+    "offline_toast": false
+  }
+}

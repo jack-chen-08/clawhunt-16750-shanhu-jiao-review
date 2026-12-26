@@ -1,0 +1,11 @@
+{
+  "bug_id": "B02",
+  "version": "v1.3.0",
+  "level": "1·第一关",
+  "repro_rate": 0.9,
+  "observed": {
+    "onboarding_step": 2,
+    "next_highlight": false,
+    "auto_pop": false
+  }
+}

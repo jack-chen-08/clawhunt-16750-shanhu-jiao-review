@@ -1,0 +1,14 @@
+[
+  {
+    "ts": 1798268786511,
+    "sku": "pkg_6yuan",
+    "amount": 6,
+    "result": "insufficient_balance"
+  },
+  {
+    "ts": 1798268786815,
+    "sku": "pkg_6yuan",
+    "amount": 6,
+    "result": "insufficient_balance"
+  }
+]

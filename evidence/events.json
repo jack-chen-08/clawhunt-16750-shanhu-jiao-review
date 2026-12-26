@@ -1,0 +1,47 @@
+[
+  {
+    "t": 3.632,
+    "kind": "console",
+    "text": "Failed to load resource: the server responded with a status of 404 (File not found)"
+  },
+  {
+    "t": 4.007,
+    "kind": "action",
+    "text": "page_goto"
+  },
+  {
+    "t": 4.426,
+    "kind": "action",
+    "text": "click #btn_start"
+  },
+  {
+    "t": 4.886,
+    "kind": "action",
+    "text": "click #btn_hint (1st)"
+  },
+  {
+    "t": 5.136,
+    "kind": "action",
+    "text": "click #btn_hint (2nd — reproduce stuck)"
+  },
+  {
+    "t": 5.437,
+    "kind": "action",
+    "text": "click #btn_shop"
+  },
+  {
+    "t": 5.772,
+    "kind": "action",
+    "text": "click #btn_buy_pkg (1st — insufficient)"
+  },
+  {
+    "t": 6.074,
+    "kind": "action",
+    "text": "click #btn_buy_pkg (2nd — B07 duplicate)"
+  },
+  {
+    "t": 6.586,
+    "kind": "action",
+    "text": "click #btn_watch_ad"
+  }
+]

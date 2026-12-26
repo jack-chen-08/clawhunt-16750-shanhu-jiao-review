@@ -1,0 +1,10 @@
+{
+  "bug_id": "B05",
+  "version": "v1.2.0",
+  "level": "3·商店",
+  "repro_rate": 0.7,
+  "observed": {
+    "coin_before": 0,
+    "coin_after_render": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "bug_id": "B03",
+  "version": "v1.3.0",
+  "level": "0·首启",
+  "repro_rate": 1.0,
+  "observed": {
+    "age_gate_shown": false,
+    "privacy_checked": false
+  }
+}

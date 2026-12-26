@@ -1,0 +1,54 @@
+{
+  "versions": {
+    "v1.0.0": {
+      "commit": "0dcf8a2a3fe582344c38303291b2cab571f6f28d",
+      "note": "HTML 骨架 + Canvas + 3 条鱼"
+    },
+    "v1.1.0": {
+      "commit": "5058d0f8dfe471c0ad6101e8f8868c4227117eec",
+      "note": "新手引导四步漏斗"
+    },
+    "v1.2.0": {
+      "commit": "eef672bf5606e88199cfa6ee4e8e97c2b3ad1d1c",
+      "note": "商店 + MockPay 假网关"
+    },
+    "v1.3.0": {
+      "commit": "5c2d0b99943886397ed6af2c633102b6e357a887",
+      "note": "商业化上线当前版（含评审样 bug）"
+    }
+  },
+  "levels": {
+    "0·首启": {
+      "version": "v1.0.0+"
+    },
+    "1·第一关": {
+      "version": "v1.1.0+"
+    },
+    "3·商店": {
+      "version": "v1.2.0+"
+    },
+    "全局": {
+      "version": "v1.3.0"
+    }
+  },
+  "screenshots": {
+    "01_launch.png": "首启界面",
+    "02_after_start.png": "按开始后 · 第一关",
+    "03_hint_stuck.png": "新手引导连点两次卡死",
+    "04_shop.png": "商店界面",
+    "05_pay_result.png": "购买结果（余额不足）",
+    "06_after_ad.png": "看完激励视频后"
+  },
+  "issue_to_bug": {
+    "I01": "B01",
+    "I02": "B02",
+    "I03": "B03",
+    "I04": "B04",
+    "I05": "B05",
+    "I06": "B06",
+    "I07": "B07",
+    "I08": "B08",
+    "I09": "B09",
+    "I10": "B10"
+  }
+}
